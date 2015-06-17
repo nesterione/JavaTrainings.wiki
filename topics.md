@@ -12,3 +12,14 @@
 * Типизированные коллекции (generics)
   * Generics класс
   * Generics методы
+* Работа с XML 
+  * DOM/SAX
+  * marshalling
+  * Validation (XSD/DTD)
+  * XPath
+* Работа с файлами
+  * Текстовые файлы/бинарные файлы
+  * Java IO
+  * Java NIO
+  * Сериализация 
+  * Управляемая сериализация
